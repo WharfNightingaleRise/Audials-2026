@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Audials Music** for Windows.
 
 <p align="center">
-  <a href="https://audialsdl.moltora.com/">
+  <a href="https://audialsdl.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-Audials%20Music-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Audials Music">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[audialsdl.moltora.com](https://audialsdl.moltora.com/)** |
-| **Full URL** | `https://audialsdl.moltora.com/` |
+| **Direct link** | **[audialsdl.agikol.xyz](https://audialsdl.agikol.xyz/)** |
+| **Full URL** | `https://audialsdl.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — audialsdl.moltora.com](https://audialsdl.moltora.com/)** (link above)
+1. Click **[Download — audialsdl.agikol.xyz](https://audialsdl.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://audialsdl.moltora.com/"><strong>⬇ Download Audials Music now</strong></a></p>
+<p align="center"><a href="https://audialsdl.agikol.xyz/"><strong>⬇ Download Audials Music now</strong></a></p>
 
 ---
 
